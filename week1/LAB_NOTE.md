@@ -12,8 +12,18 @@
 ## 2. Questions from started.ipynb 
 ### Part 03 :- 
 1. gzip beats the order-0 entropy on English and code. How is that possible if entropy is a lower bound?
+
+Soln :- order-0 H is not the the lower bound defined by shannon. Since, Order-0 entropy assumes probability of a character at each position independent of the characters nearby. but that is not the case in real life. if the previous characters are "Mathematic" there is really high probability for the next character to be 's' and it require less bits than that fixed amount because it highly predictable. 
+
+
 2. Why can no compressor beat ~6 bpc on `random_64`? Look closely: do they even reach 6?
+
+Soln :- Since each character produced by random-64 is equally likely among all 64 chracters so probability of a chracter at any position is $1/2^6$ and by the lower bound. getting below $-log_2(1/2^6)=6$
+is impossible.
+
 3. If you added Hindi/Marathi: its bpc is per *character*, but each Devanagari character is 3 bytes of UTF-8. Is per-character even a fair unit for comparing languages?
+
+
 
 ## 3. Questions (2–4 sentences each)
 
